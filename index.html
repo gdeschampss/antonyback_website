@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Antony Back | Editor de Vídeo & Videomaker</title>
-<meta name="description" content="Antony Back, editor de vídeo e videomaker. VSL's, criativos, recaps, trailers e institucionais com ritmo, cor e som pensados para vender e emocionar.">
+<title>Antony Back | Video Editor & Videomaker</title>
+<meta name="description" content="Antony Back, video editor and videomaker. VSLs, ad creatives, recaps, trailers and institutional videos with pacing, color and sound designed to sell and move people.">
 <meta name="claude:search" content="Landing page de portfólio de um editor de vídeo e videomaker, mistura de landing page com Linktree. Fundo branco, azul-marinho e preto, nome gigante em tipografia condensada, menu lateral cinético em tela preta, galeria elástica de vídeos que se expandem tocando e carrossel com player do YouTube.">
-<meta property="og:title" content="Antony Back | Editor de Vídeo & Videomaker">
-<meta property="og:description" content="Vídeos que prendem do primeiro ao último segundo.">
+<meta property="og:title" content="Antony Back | Video Editor & Videomaker">
+<meta property="og:description" content="Videos that hook viewers from the first second to the last.">
 <meta name="theme-color" content="#ffffff">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -89,17 +89,21 @@ section{padding-block:clamp(56px,9vw,120px)}
 .menu.open .mfoot{opacity:1;transform:none;transition-delay:.7s}
 .mfoot a{color:#fff;width:fit-content}
 .mfoot a:hover{text-decoration:underline}
+.lang{display:flex;gap:6px;margin-bottom:14px}
+.lang button{min-width:52px;height:40px;padding:0 14px;border-radius:99px;border:1.5px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-weight:600;font-size:14px;letter-spacing:.04em;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.lang button:hover{border-color:#fff}
+.lang button[aria-pressed="true"]{background:#fff;color:#0a0a0a;border-color:#fff}
 </style>
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="logo cond" href="#inicio">Antony Back</a>
     <div class="nright">
-      <a class="btn solid wa" href="https://wa.me/5547996688989?text=Oi%20Antony!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20v%C3%ADdeo." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+      <a class="btn solid wa wa-msg" href="https://wa.me/5547996688989" target="_blank" rel="noopener" aria-label="Message on WhatsApp" data-i18n-attr="aria-label:waCta">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
         <span>WhatsApp</span>
       </a>
       <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="menu">
-        <span class="lab"><span>Menu</span><span>Fechar</span></span><i class="ic" aria-hidden="true"></i>
+        <span class="lab"><span data-i18n="menu">Menu</span><span data-i18n="close">Close</span></span><i class="ic" aria-hidden="true"></i>
       </button>
     </div>
   </div>
@@ -110,6 +114,11 @@ section{padding-block:clamp(56px,9vw,120px)}
   <nav class="panel" aria-label="Menu">
     <ul class="mlist" id="mlist"></ul>
     <div class="mfoot">
+      <div class="lang" id="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:langLabel">
+        <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
+        <button type="button" data-lang="pt" aria-pressed="false" lang="pt-BR" title="Português">PT</button>
+        <button type="button" data-lang="es" aria-pressed="false" lang="es" title="Español">ES</button>
+      </div>
       <a href="https://wa.me/5547996688989" target="_blank" rel="noopener">WhatsApp (47) 99668-8989</a>
       <a href="https://instagram.com/antonyfilms_" target="_blank" rel="noopener">Instagram @antonyfilms_</a>
       <a href="mailto:antonyanazus@gmail.com">antonyanazus@gmail.com</a>
@@ -139,13 +148,13 @@ section{padding-block:clamp(56px,9vw,120px)}
   <div class="wrap">
     <div class="stage">
       <h2 class="name cond" aria-label="Antony Back"><span class="a">Antony</span><span class="b">Ba<span>ck</span></span></h2>
-      <h1>Vídeos que <span class="ser">prendem</span> do primeiro ao último segundo.</h1>
+      <h1 data-i18n="heroH1">Videos that <span class="ser">hook</span> viewers from the first second to the last.</h1>
       <div class="side">
-        <p>Eu pego o seu material bruto e devolvo um vídeo com ritmo, cor e som no lugar, feito para vender, emocionar e fazer as pessoas assistirem até o fim.</p>
+        <p data-i18n="heroP">I take your raw footage and give you back a video with pacing, color and sound in place, made to sell, move people and keep them watching to the end.</p>
         <div class="ctas">
-          <a class="btn solid" href="https://wa.me/5547996688989?text=Oi%20Antony!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20v%C3%ADdeo." target="_blank" rel="noopener">Chamar no WhatsApp
+          <a class="btn solid wa-msg" href="https://wa.me/5547996688989" target="_blank" rel="noopener"><span data-i18n="waCta">Message on WhatsApp</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-          <a class="btn ghost" href="#portfolio">Ver trabalhos</a>
+          <a class="btn ghost" href="#portfolio" data-i18n="seeWork">See my work</a>
         </div>
       </div>
     </div>
@@ -162,9 +171,9 @@ section{padding-block:clamp(56px,9vw,120px)}
 .q.main{background:var(--navy);color:#fff}
 .q.main:hover,.q.main:focus-visible{background:var(--ink)}
 </style>
-<section class="quick" aria-label="Links rápidos">
+<section class="quick" aria-label="Quick links" data-i18n-attr="aria-label:quickLinks">
   <div class="wrap qgrid">
-    <a class="q main" href="https://wa.me/5547996688989?text=Oi%20Antony!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20v%C3%ADdeo." target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+    <a class="q main wa-msg" href="https://wa.me/5547996688989" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
     </a>
     <a class="q" href="https://instagram.com/antonyfilms_" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram">
@@ -173,7 +182,7 @@ section{padding-block:clamp(56px,9vw,120px)}
     <a class="q" href="mailto:antonyanazus@gmail.com" aria-label="E-mail" title="E-mail">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
     </a>
-    <a class="q" href="#portfolio" aria-label="Ver portfólio" title="Portfólio">
+    <a class="q" href="#portfolio" aria-label="See portfolio" title="Portfolio" data-i18n-attr="aria-label:seePortfolio;title:navPortfolio">
       <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
     </a>
   </div>
@@ -223,8 +232,8 @@ section{padding-block:clamp(56px,9vw,120px)}
 <section class="show" id="portfolio">
   <div class="wrap">
     <div class="head">
-      <h2 class="h2 cond">Assista ao <span class="ser">trabalho</span></h2>
-      <p>Passe o mouse ou toque em um vídeo para ver ele rodando. Para assistir completo com som, é só clicar no botão.</p>
+      <h2 class="h2 cond" data-i18n="showH2">Watch the <span class="ser">work</span></h2>
+      <p data-i18n="showP">Hover over or tap a video to see it play. To watch the full video with sound, just click the button.</p>
     </div>
     <div class="eg" id="eg" role="list"></div>
   </div>
@@ -247,15 +256,15 @@ section{padding-block:clamp(56px,9vw,120px)}
 <section class="serv" id="servicos">
   <div class="wrap">
     <div class="shead">
-      <h2 class="h2 cond">O que eu <span class="ser">faço</span></h2>
-      <p>Cinco formatos, um objetivo: fazer o seu público parar de rolar a tela e prestar atenção no que você tem a dizer.</p>
+      <h2 class="h2 cond" data-i18n="servH2">What I <span class="ser">do</span></h2>
+      <p data-i18n="servP">Five formats, one goal: making your audience stop scrolling and pay attention to what you have to say.</p>
     </div>
     <ul class="slist">
-      <li class="srow"><h3 class="cond">VSL's</h3><p>Cartas de vendas em vídeo com ritmo de conversa e cortes no lugar certo, para levar quem assiste até o botão de compra.</p><span class="tag">Vendas</span></li>
-      <li class="srow"><h3 class="cond">Criativos</h3><p>Anúncios curtos que ganham a atenção nos três primeiros segundos, prontos para tráfego pago e redes sociais.</p><span class="tag">Anúncios</span></li>
-      <li class="srow"><h3 class="cond">Recaps</h3><p>O seu evento contado em poucos minutos: os melhores momentos, a emoção e a energia de quem estava lá.</p><span class="tag">Eventos</span></li>
-      <li class="srow"><h3 class="cond">Trailers</h3><p>Chamadas com trilha, tensão e impacto para criar expectativa antes do lançamento ou do grande dia.</p><span class="tag">Lançamentos</span></li>
-      <li class="srow"><h3 class="cond">Institucionais</h3><p>A história da sua marca ou instituição contada com clareza, imagem bonita e som limpo.</p><span class="tag">Marcas</span></li>
+      <li class="srow"><h3 class="cond" data-i18n="s1h">VSLs</h3><p data-i18n="s1p">Video sales letters with a conversational pace and cuts in the right places, taking viewers all the way to the buy button.</p><span class="tag" data-i18n="s1t">Sales</span></li>
+      <li class="srow"><h3 class="cond" data-i18n="s2h">Creatives</h3><p data-i18n="s2p">Short ads that grab attention in the first three seconds, ready for paid traffic and social media.</p><span class="tag" data-i18n="s2t">Ads</span></li>
+      <li class="srow"><h3 class="cond" data-i18n="s3h">Recaps</h3><p data-i18n="s3p">Your event told in just a few minutes: the best moments, the emotion and the energy of everyone who was there.</p><span class="tag" data-i18n="s3t">Events</span></li>
+      <li class="srow"><h3 class="cond" data-i18n="s4h">Trailers</h3><p data-i18n="s4p">Teasers with music, tension and impact to build anticipation before the launch or the big day.</p><span class="tag" data-i18n="s4t">Launches</span></li>
+      <li class="srow"><h3 class="cond" data-i18n="s5h">Institutional</h3><p data-i18n="s5p">The story of your brand or organization told with clarity, beautiful images and clean sound.</p><span class="tag" data-i18n="s5t">Brands</span></li>
     </ul>
   </div>
 </section>
@@ -291,8 +300,8 @@ section{padding-block:clamp(56px,9vw,120px)}
 <section class="work" id="trabalhos">
   <div class="wrap">
     <div class="whead">
-      <h2 class="h2 cond">Trabalhos <span class="ser">recentes</span></h2>
-      <p>Escolha um vídeo na lista e dê o play. Ele toca completo aqui mesmo.</p>
+      <h2 class="h2 cond" data-i18n="workH2">Recent <span class="ser">projects</span></h2>
+      <p data-i18n="workP">Pick a video from the list and press play. It plays in full right here.</p>
     </div>
     <div class="pl">
       <div class="mv"><div class="fr" id="mfr"></div><div class="cap"><h3 class="cond" id="mttl"></h3><span id="mdesc"></span></div></div>
@@ -339,34 +348,34 @@ section{padding-block:clamp(56px,9vw,120px)}
 </style>
 <section class="about" id="sobre">
   <div class="wrap ab">
-    <button class="zoom" type="button" id="zoom" aria-label="Ampliar foto de Antony Back">
+    <button class="zoom" type="button" id="zoom" aria-label="Enlarge photo of Antony Back" data-i18n-attr="aria-label:zoomOpen">
       <i class="pl4 tl"></i><i class="pl4 tr"></i><i class="pl4 bl"></i><i class="pl4 br"></i>
-      <div class="pic"><img src="antony.jpg" alt="Antony Back falando ao microfone, em preto e branco" width="806" height="860" loading="lazy"><span class="nm cond">Antony Back</span></div>
+      <div class="pic"><img src="antony.jpg" alt="Antony Back speaking into a microphone, in black and white" data-i18n-attr="alt:photoAlt" width="806" height="860" loading="lazy"><span class="nm cond">Antony Back</span></div>
       <span class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
     </button>
     <div class="lead">
-      <span class="kick">Quem edita</span>
-      <h2 class="cond">Sobre <span class="ser">mim</span></h2>
+      <span class="kick" data-i18n="kick">The editor</span>
+      <h2 class="cond" data-i18n="aboutH2">About <span class="ser">me</span></h2>
     </div>
     <div class="rest">
-      <p>Sou <b>Antony Back</b>, editor de vídeo e videomaker. Trabalho com criadores de conteúdo, infoprodutores, empresas, igrejas e eventos que precisam de vídeo bom e no prazo, com qualidade de agência e a agilidade de quem fala direto com você.</p>
-      <p>Cada projeto recebe atenção ao detalhe, prazo combinado e conversa sem enrolação. O processo precisa ser tão bom quanto o vídeo final.</p>
-      <a class="btn solid" href="#contato">Vamos conversar
+      <p data-i18n="about1">I'm <b>Antony Back</b>, a video editor and videomaker. I work with content creators, digital product creators, companies, churches and events that need good video on time, with agency-level quality and the agility of someone who talks to you directly.</p>
+      <p data-i18n="about2">Every project gets attention to detail, an agreed deadline and straightforward communication. The process has to be as good as the final video.</p>
+      <a class="btn solid" href="#contato"><span data-i18n="letsTalk">Let's talk</span>
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <div class="how">
-        <h3 class="cond">Como eu <span class="ser">trabalho</span></h3>
+        <h3 class="cond" data-i18n="howH3">How I <span class="ser">work</span></h3>
         <ul class="chk">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Edição pensada para reter e converter</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Conversa direta pelo WhatsApp</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Entrega organizada e dentro do prazo</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>Experiência com vários formatos e nichos</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span data-i18n="how1">Editing designed to retain and convert</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span data-i18n="how2">Direct communication on WhatsApp</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span data-i18n="how3">Organized, on-time delivery</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span data-i18n="how4">Experience across many formats and niches</span></li>
         </ul>
       </div>
     </div>
   </div>
-  <div class="zx" id="zx" role="dialog" aria-modal="true" aria-label="Foto ampliada">
-    <img src="antony.jpg" alt="Antony Back falando ao microfone, em preto e branco">
-    <button type="button" id="zxc" aria-label="Fechar foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg></button>
+  <div class="zx" id="zx" role="dialog" aria-modal="true" aria-label="Enlarged photo" data-i18n-attr="aria-label:zoomed">
+    <img src="antony.jpg" alt="Antony Back speaking into a microphone, in black and white" data-i18n-attr="alt:photoAlt">
+    <button type="button" id="zxc" aria-label="Close photo" data-i18n-attr="aria-label:zoomClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg></button>
   </div>
 </section>
 
@@ -388,9 +397,9 @@ footer .fl a{padding:8px 14px;border-radius:99px;background:var(--soft)}
 </style>
 <section class="talk" id="contato">
   <div class="wrap">
-    <h2 class="mega cond">Bora <span class="ser">criar</span> junto?</h2>
+    <h2 class="mega cond" data-i18n="talkH2">Let's <span class="ser">create</span> together?</h2>
     <div class="trow">
-      <p>Me conta o que você precisa: formato, prazo e onde o vídeo vai rodar. Eu respondo rápido e a gente já sai com um plano.</p>
+      <p data-i18n="talkP">Tell me what you need: format, deadline and where the video will run. I reply fast and we'll come out with a plan right away.</p>
       <ul>
         <li><a href="https://wa.me/5547996688989" target="_blank" rel="noopener">WhatsApp <small>(47) 99668-8989</small></a></li>
         <li><a href="mailto:antonyanazus@gmail.com">E-mail <small>antonyanazus@gmail.com</small></a></li>
@@ -398,8 +407,8 @@ footer .fl a{padding:8px 14px;border-radius:99px;background:var(--soft)}
       </ul>
     </div>
     <footer>
-      <span>© <span id="yr">2026</span> Antony Back. Todos os direitos reservados.</span>
-      <nav class="fl" aria-label="Rodapé"><a href="#portfolio">Portfólio</a><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a></nav>
+      <span>© <span id="yr">2026</span> Antony Back. <span data-i18n="rights">All rights reserved.</span></span>
+      <nav class="fl" aria-label="Footer" data-i18n-attr="aria-label:footer"><a href="#portfolio" data-i18n="navPortfolio">Portfolio</a><a href="#servicos" data-i18n="navServices">Services</a><a href="#sobre" data-i18n="navAbout">About</a></nav>
     </footer>
   </div>
 </section>
@@ -421,22 +430,102 @@ footer .fl a{padding:8px 14px;border-radius:99px;background:var(--soft)}
 </style>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbt">
   <div class="box">
-    <div class="bar"><b id="lbt">Vídeo</b><button class="x" type="button" id="lbx" aria-label="Fechar vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="bar"><b id="lbt">Video</b><button class="x" type="button" id="lbx" aria-label="Close video" data-i18n-attr="aria-label:closeVideo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
     <div class="vid" id="lbv"></div>
-    <a class="yt" id="lby" href="#" target="_blank" rel="noopener">Abrir no YouTube</a>
+    <a class="yt" id="lby" href="#" target="_blank" rel="noopener" data-i18n="openYt">Open on YouTube</a>
   </div>
 </div>
 
 <script>
 {
+/* IDIOMAS: inglês é o principal; português e espanhol pelo menu */
+const T={
+ en:{title:"Antony Back | Video Editor & Videomaker",desc:"Antony Back, video editor and videomaker. VSLs, ad creatives, recaps, trailers and institutional videos with pacing, color and sound designed to sell and move people.",
+  waMsg:"Hi Antony! I saw your portfolio and I'd like to talk about a video.",
+  menu:"Menu",close:"Close",langLabel:"Language",waCta:"Message on WhatsApp",
+  nav:["Home","Portfolio","Services","Projects","About","Contact"],
+  heroH1:'Videos that <span class="ser">hook</span> viewers from the first second to the last.',
+  heroP:"I take your raw footage and give you back a video with pacing, color and sound in place, made to sell, move people and keep them watching to the end.",
+  seeWork:"See my work",quickLinks:"Quick links",seePortfolio:"See portfolio",navPortfolio:"Portfolio",navServices:"Services",navAbout:"About",
+  showH2:'Watch the <span class="ser">work</span>',showP:"Hover over or tap a video to see it play. To watch the full video with sound, just click the button.",
+  servH2:'What I <span class="ser">do</span>',servP:"Five formats, one goal: making your audience stop scrolling and pay attention to what you have to say.",
+  s1h:"VSLs",s1p:"Video sales letters with a conversational pace and cuts in the right places, taking viewers all the way to the buy button.",s1t:"Sales",
+  s2h:"Creatives",s2p:"Short ads that grab attention in the first three seconds, ready for paid traffic and social media.",s2t:"Ads",
+  s3h:"Recaps",s3p:"Your event told in just a few minutes: the best moments, the emotion and the energy of everyone who was there.",s3t:"Events",
+  s4h:"Trailers",s4p:"Teasers with music, tension and impact to build anticipation before the launch or the big day.",s4t:"Launches",
+  s5h:"Institutional",s5p:"The story of your brand or organization told with clarity, beautiful images and clean sound.",s5t:"Brands",
+  workH2:'Recent <span class="ser">projects</span>',workP:"Pick a video from the list and press play. It plays in full right here.",
+  zoomOpen:"Enlarge photo of Antony Back",photoAlt:"Antony Back speaking into a microphone, in black and white",zoomed:"Enlarged photo",zoomClose:"Close photo",
+  kick:"The editor",aboutH2:'About <span class="ser">me</span>',
+  about1:"I'm <b>Antony Back</b>, a video editor and videomaker. I work with content creators, digital product creators, companies, churches and events that need good video on time, with agency-level quality and the agility of someone who talks to you directly.",
+  about2:"Every project gets attention to detail, an agreed deadline and straightforward communication. The process has to be as good as the final video.",
+  letsTalk:"Let's talk",howH3:'How I <span class="ser">work</span>',
+  how1:"Editing designed to retain and convert",how2:"Direct communication on WhatsApp",how3:"Organized, on-time delivery",how4:"Experience across many formats and niches",
+  talkH2:'Let\'s <span class="ser">create</span> together?',talkP:"Tell me what you need: format, deadline and where the video will run. I reply fast and we'll come out with a plan right away.",
+  rights:"All rights reserved.",footer:"Footer",closeVideo:"Close video",openYt:"Open on YouTube",video:"Video",
+  watchFull:"Watch full video",preview:"Preview: ",watch:"Watch "},
+ pt:{title:"Antony Back | Editor de Vídeo & Videomaker",desc:"Antony Back, editor de vídeo e videomaker. VSL's, criativos, recaps, trailers e institucionais com ritmo, cor e som pensados para vender e emocionar.",
+  waMsg:"Oi Antony! Vi seu portfólio e quero falar sobre um vídeo.",
+  menu:"Menu",close:"Fechar",langLabel:"Idioma",waCta:"Chamar no WhatsApp",
+  nav:["Início","Portfólio","Serviços","Trabalhos","Sobre","Contato"],
+  heroH1:'Vídeos que <span class="ser">prendem</span> do primeiro ao último segundo.',
+  heroP:"Eu pego o seu material bruto e devolvo um vídeo com ritmo, cor e som no lugar, feito para vender, emocionar e fazer as pessoas assistirem até o fim.",
+  seeWork:"Ver trabalhos",quickLinks:"Links rápidos",seePortfolio:"Ver portfólio",navPortfolio:"Portfólio",navServices:"Serviços",navAbout:"Sobre",
+  showH2:'Assista ao <span class="ser">trabalho</span>',showP:"Passe o mouse ou toque em um vídeo para ver ele rodando. Para assistir completo com som, é só clicar no botão.",
+  servH2:'O que eu <span class="ser">faço</span>',servP:"Cinco formatos, um objetivo: fazer o seu público parar de rolar a tela e prestar atenção no que você tem a dizer.",
+  s1h:"VSL's",s1p:"Cartas de vendas em vídeo com ritmo de conversa e cortes no lugar certo, para levar quem assiste até o botão de compra.",s1t:"Vendas",
+  s2h:"Criativos",s2p:"Anúncios curtos que ganham a atenção nos três primeiros segundos, prontos para tráfego pago e redes sociais.",s2t:"Anúncios",
+  s3h:"Recaps",s3p:"O seu evento contado em poucos minutos: os melhores momentos, a emoção e a energia de quem estava lá.",s3t:"Eventos",
+  s4h:"Trailers",s4p:"Chamadas com trilha, tensão e impacto para criar expectativa antes do lançamento ou do grande dia.",s4t:"Lançamentos",
+  s5h:"Institucionais",s5p:"A história da sua marca ou instituição contada com clareza, imagem bonita e som limpo.",s5t:"Marcas",
+  workH2:'Trabalhos <span class="ser">recentes</span>',workP:"Escolha um vídeo na lista e dê o play. Ele toca completo aqui mesmo.",
+  zoomOpen:"Ampliar foto de Antony Back",photoAlt:"Antony Back falando ao microfone, em preto e branco",zoomed:"Foto ampliada",zoomClose:"Fechar foto",
+  kick:"Quem edita",aboutH2:'Sobre <span class="ser">mim</span>',
+  about1:"Sou <b>Antony Back</b>, editor de vídeo e videomaker. Trabalho com criadores de conteúdo, infoprodutores, empresas, igrejas e eventos que precisam de vídeo bom e no prazo, com qualidade de agência e a agilidade de quem fala direto com você.",
+  about2:"Cada projeto recebe atenção ao detalhe, prazo combinado e conversa sem enrolação. O processo precisa ser tão bom quanto o vídeo final.",
+  letsTalk:"Vamos conversar",howH3:'Como eu <span class="ser">trabalho</span>',
+  how1:"Edição pensada para reter e converter",how2:"Conversa direta pelo WhatsApp",how3:"Entrega organizada e dentro do prazo",how4:"Experiência com vários formatos e nichos",
+  talkH2:'Bora <span class="ser">criar</span> junto?',talkP:"Me conta o que você precisa: formato, prazo e onde o vídeo vai rodar. Eu respondo rápido e a gente já sai com um plano.",
+  rights:"Todos os direitos reservados.",footer:"Rodapé",closeVideo:"Fechar vídeo",openYt:"Abrir no YouTube",video:"Vídeo",
+  watchFull:"Assistir completo",preview:"Prévia: ",watch:"Assistir "},
+ es:{title:"Antony Back | Editor de Video & Videomaker",desc:"Antony Back, editor de video y videomaker. VSL's, creativos, recaps, tráileres e institucionales con ritmo, color y sonido pensados para vender y emocionar.",
+  waMsg:"¡Hola Antony! Vi tu portafolio y quiero hablar sobre un video.",
+  menu:"Menú",close:"Cerrar",langLabel:"Idioma",waCta:"Escribir por WhatsApp",
+  nav:["Inicio","Portafolio","Servicios","Trabajos","Sobre mí","Contacto"],
+  heroH1:'Videos que <span class="ser">atrapan</span> del primer al último segundo.',
+  heroP:"Tomo tu material en bruto y te devuelvo un video con ritmo, color y sonido en su lugar, hecho para vender, emocionar y lograr que la gente lo vea hasta el final.",
+  seeWork:"Ver trabajos",quickLinks:"Enlaces rápidos",seePortfolio:"Ver portafolio",navPortfolio:"Portafolio",navServices:"Servicios",navAbout:"Sobre mí",
+  showH2:'Mira el <span class="ser">trabajo</span>',showP:"Pasa el mouse o toca un video para verlo en movimiento. Para verlo completo con sonido, solo haz clic en el botón.",
+  servH2:'Lo que <span class="ser">hago</span>',servP:"Cinco formatos, un objetivo: que tu público deje de deslizar la pantalla y preste atención a lo que tienes para decir.",
+  s1h:"VSL's",s1p:"Cartas de ventas en video con ritmo de conversación y cortes en el lugar justo, para llevar a quien mira hasta el botón de compra.",s1t:"Ventas",
+  s2h:"Creativos",s2p:"Anuncios cortos que captan la atención en los tres primeros segundos, listos para tráfico pago y redes sociales.",s2t:"Anuncios",
+  s3h:"Recaps",s3p:"Tu evento contado en pocos minutos: los mejores momentos, la emoción y la energía de quienes estuvieron allí.",s3t:"Eventos",
+  s4h:"Tráileres",s4p:"Avances con música, tensión e impacto para crear expectativa antes del lanzamiento o del gran día.",s4t:"Lanzamientos",
+  s5h:"Institucionales",s5p:"La historia de tu marca o institución contada con claridad, imagen bonita y sonido limpio.",s5t:"Marcas",
+  workH2:'Trabajos <span class="ser">recientes</span>',workP:"Elige un video de la lista y dale play. Se reproduce completo aquí mismo.",
+  zoomOpen:"Ampliar foto de Antony Back",photoAlt:"Antony Back hablando al micrófono, en blanco y negro",zoomed:"Foto ampliada",zoomClose:"Cerrar foto",
+  kick:"Quién edita",aboutH2:'Sobre <span class="ser">mí</span>',
+  about1:"Soy <b>Antony Back</b>, editor de video y videomaker. Trabajo con creadores de contenido, infoproductores, empresas, iglesias y eventos que necesitan buen video y a tiempo, con calidad de agencia y la agilidad de quien habla directo contigo.",
+  about2:"Cada proyecto recibe atención al detalle, plazo acordado y una conversación sin rodeos. El proceso tiene que ser tan bueno como el video final.",
+  letsTalk:"Hablemos",howH3:'Cómo <span class="ser">trabajo</span>',
+  how1:"Edición pensada para retener y convertir",how2:"Conversación directa por WhatsApp",how3:"Entrega organizada y dentro del plazo",how4:"Experiencia con varios formatos y nichos",
+  talkH2:'¿Creamos <span class="ser">juntos</span>?',talkP:"Cuéntame lo que necesitas: formato, plazo y dónde se va a publicar el video. Respondo rápido y enseguida salimos con un plan.",
+  rights:"Todos los derechos reservados.",footer:"Pie de página",closeVideo:"Cerrar video",openYt:"Abrir en YouTube",video:"Video",
+  watchFull:"Ver completo",preview:"Vista previa: ",watch:"Ver "}
+};
 const V=[
- {id:"qmxeI__y4zE",cat:"Trailer",t:"Cies 2026",d:"Trailer de conferência"},
- {id:"RulgKplr-4E",cat:"Recap",t:"Cruzada de Milagres",d:"Resumo de evento"},
- {id:"fO6QsAtQQsE",cat:"VSL",t:"Imersão para Empresários",d:"Video Sales Letter"},
- {id:"isSPi3sf1sE",cat:"Institucional",t:"Formatura Exousia",d:"Vídeo institucional"},
- {id:"7Z-W9JRbo6o",cat:"Criativo",t:"Criativo",d:"Anúncio para redes"},
- {id:"2AoL3JImBc0",cat:"Evento",t:"Evento Pastoral",d:"Cobertura de evento"}
+ {id:"qmxeI__y4zE",cat:{en:"Trailer",pt:"Trailer",es:"Tráiler"},t:"Cies 2026",d:{en:"Conference trailer",pt:"Trailer de conferência",es:"Tráiler de conferencia"}},
+ {id:"RulgKplr-4E",cat:{en:"Recap",pt:"Recap",es:"Recap"},t:"Cruzada de Milagres",d:{en:"Event recap",pt:"Resumo de evento",es:"Resumen de evento"}},
+ {id:"fO6QsAtQQsE",cat:{en:"VSL",pt:"VSL",es:"VSL"},t:"Imersão para Empresários",d:{en:"Video Sales Letter",pt:"Video Sales Letter",es:"Video Sales Letter"}},
+ {id:"isSPi3sf1sE",cat:{en:"Institutional",pt:"Institucional",es:"Institucional"},t:"Formatura Exousia",d:{en:"Institutional video",pt:"Vídeo institucional",es:"Video institucional"}},
+ {id:"7Z-W9JRbo6o",cat:{en:"Creative",pt:"Criativo",es:"Creativo"},t:{en:"Creative",pt:"Criativo",es:"Creativo"},d:{en:"Social media ad",pt:"Anúncio para redes",es:"Anuncio para redes"}},
+ {id:"2AoL3JImBc0",cat:{en:"Event",pt:"Evento",es:"Evento"},t:"Evento Pastoral",d:{en:"Event coverage",pt:"Cobertura de evento",es:"Cobertura de evento"}}
 ];
+let L="en";
+try{const s=localStorage.getItem("lang");if(T[s])L=s}catch(e){}
+const tx=k=>T[L][k];
+const loc=x=>typeof x==="string"?x:x[L];
+const vc=v=>loc(v.cat),vt=v=>loc(v.t),vd=v=>loc(v.d);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const thumb=(id,q)=>`https://i.ytimg.com/vi/${id}/${q||"hqdefault"}.jpg`;
 const hi=id=>thumb(id,"maxresdefault");
@@ -447,8 +536,8 @@ const playI='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z
 
 /* MENU */
 const nav=document.getElementById("nav"),menu=document.getElementById("menu"),mbtn=document.getElementById("mbtn"),ml=document.getElementById("mlist");
-const M=[["Início","#inicio"],["Portfólio","#portfolio"],["Serviços","#servicos"],["Trabalhos","#trabalhos"],["Sobre","#sobre"],["Contato","#contato"]];
-ml.innerHTML=M.map(([t,h],i)=>`<li><a class="cond" href="${h}" style="--i:${i}" tabindex="-1"><span class="roll"><span>${t}</span><span aria-hidden="true">${t}</span></span></a></li>`).join("");
+const M=["#inicio","#portfolio","#servicos","#trabalhos","#sobre","#contato"];
+ml.innerHTML=M.map((h,i)=>`<li><a class="cond" href="${h}" style="--i:${i}" tabindex="-1"><span class="roll"><span></span><span aria-hidden="true"></span></span></a></li>`).join("");
 const setMenu=o=>{menu.classList.toggle("open",o);nav.classList.toggle("open",o);document.body.classList.toggle("lock",o);mbtn.setAttribute("aria-expanded",o);menu.setAttribute("aria-hidden",!o);ml.querySelectorAll("a").forEach(a=>a.tabIndex=o?0:-1);if(o)setTimeout(()=>ml.querySelector("a").focus({preventScroll:true}),450)};
 mbtn.onclick=()=>setMenu(!menu.classList.contains("open"));
 menu.addEventListener("click",e=>{if(e.target.closest("[data-close]")||e.target.closest(".mlist a"))setMenu(false)});
@@ -456,12 +545,12 @@ ml.querySelectorAll("a").forEach(a=>{a.addEventListener("mouseenter",e=>{const r
 
 /* GALERIA ELÁSTICA */
 const eg=document.getElementById("eg");
-eg.innerHTML=V.map((v,i)=>`<div class="gi${i===0?" on":""}" role="listitem" tabindex="0" data-i="${i}" aria-label="${esc(v.cat+": "+v.t)}">
+eg.innerHTML=V.map((v,i)=>`<div class="gi${i===0?" on":""}" role="listitem" tabindex="0" data-i="${i}">
  <div class="gm"><img src="${hi(v.id)}" alt="" loading="lazy" onerror="fb(this)"></div>
- <div class="gv"><b class="cond">${esc(v.t)}</b><small>${esc(v.cat)}</small></div>
- <div class="gx"><span class="cat">${esc(v.cat)}</span><h3 class="cond">${esc(v.t)}</h3><button type="button" data-full="${i}">Assistir completo ${arrow}</button></div></div>`).join("");
+ <div class="gv"><b class="cond"></b><small></small></div>
+ <div class="gx"><span class="cat"></span><h3 class="cond"></h3><button type="button" data-full="${i}"><span></span> ${arrow}</button></div></div>`).join("");
 const gis=[...eg.children];let gt=null;
-const preview=g=>{gis.forEach(x=>{if(x!==g){const f=x.querySelector("iframe");f&&f.remove()}});if(g.querySelector("iframe"))return;const id=V[g.dataset.i].id;const f=document.createElement("iframe");f.title="Prévia: "+V[g.dataset.i].t;f.allow="autoplay; encrypted-media";f.tabIndex=-1;f.src=yt(id,`autoplay=1&mute=1&controls=0&loop=1&playlist=${encodeURIComponent(id)}&disablekb=1&start=3`);f.onload=()=>setTimeout(()=>f.classList.add("ready"),600);g.querySelector(".gm").appendChild(f)};
+const preview=g=>{gis.forEach(x=>{if(x!==g){const f=x.querySelector("iframe");f&&f.remove()}});if(g.querySelector("iframe"))return;const id=V[g.dataset.i].id;const f=document.createElement("iframe");f.title=tx("preview")+vt(V[g.dataset.i]);f.allow="autoplay; encrypted-media";f.tabIndex=-1;f.src=yt(id,`autoplay=1&mute=1&controls=0&loop=1&playlist=${encodeURIComponent(id)}&disablekb=1&start=3`);f.onload=()=>setTimeout(()=>f.classList.add("ready"),600);g.querySelector(".gm").appendChild(f)};
 const act=g=>{if(!g.classList.contains("on")){gis.forEach(x=>x.classList.toggle("on",x===g))}clearTimeout(gt);gt=setTimeout(()=>preview(g),450)};
 const hover=matchMedia("(hover:hover) and (min-width:820px)");
 gis.forEach(g=>{g.addEventListener("mouseenter",()=>{if(hover.matches)act(g)});g.addEventListener("click",e=>{if(!e.target.closest("[data-full]"))act(g)});g.addEventListener("focus",()=>act(g));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open(+g.dataset.i,g)}})});
@@ -470,11 +559,12 @@ new IntersectionObserver(es=>es.forEach(e=>{const g=eg.querySelector(".gi.on");i
 
 /* TRABALHOS: PLAYER + LISTA */
 const mfr=document.getElementById("mfr"),plist=document.getElementById("plist");let cur=0;
-const facade=i=>{const v=V[i];mfr.innerHTML=`<img src="${hi(v.id)}" alt="" onerror="fb(this)"><button class="hit" type="button" aria-label="Assistir ${esc(v.t)}"><i>${playI}</i></button>`;document.getElementById("mttl").textContent=v.t;document.getElementById("mdesc").textContent=v.d};
-plist.innerHTML=V.map((v,i)=>`<li><button type="button" data-i="${i}" aria-current="${i===0}"><span class="th"><img src="${thumb(v.id,"mqdefault")}" alt="" loading="lazy" onerror="this.remove()"></span><span><b class="cond">${esc(v.t)}</b><small>${esc(v.cat)}</small></span></button></li>`).join("");
+const capt=()=>{const v=V[cur];document.getElementById("mttl").textContent=vt(v);document.getElementById("mdesc").textContent=vd(v);const h=mfr.querySelector(".hit");h&&h.setAttribute("aria-label",tx("watch")+vt(v));const f=mfr.querySelector("iframe");f&&(f.title=vt(v))};
+const facade=i=>{const v=V[i];mfr.innerHTML=`<img src="${hi(v.id)}" alt="" onerror="fb(this)"><button class="hit" type="button"><i>${playI}</i></button>`;capt()};
+plist.innerHTML=V.map((v,i)=>`<li><button type="button" data-i="${i}" aria-current="${i===0}"><span class="th"><img src="${thumb(v.id,"mqdefault")}" alt="" loading="lazy" onerror="this.remove()"></span><span><b class="cond"></b><small></small></span></button></li>`).join("");
 facade(0);
 plist.addEventListener("click",e=>{const b=e.target.closest("[data-i]");if(!b)return;cur=+b.dataset.i;plist.querySelectorAll("button").forEach(x=>x.setAttribute("aria-current",x===b));facade(cur);if(matchMedia("(max-width:959px)").matches)mfr.scrollIntoView({behavior:"smooth",block:"center"})});
-mfr.addEventListener("click",e=>{if(!e.target.closest(".hit"))return;const v=V[cur];mfr.innerHTML=`<iframe src="${yt(v.id,"autoplay=1")}" title="${esc(v.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`});
+mfr.addEventListener("click",e=>{if(!e.target.closest(".hit"))return;const v=V[cur];mfr.innerHTML=`<iframe src="${yt(v.id,"autoplay=1")}" title="${esc(vt(v))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`});
 
 /* FOTO COM ZOOM */
 const zoom=document.getElementById("zoom"),zx=document.getElementById("zx"),zimg=zx.querySelector("img");
@@ -483,8 +573,8 @@ const zclose=()=>{zx.classList.remove("open");document.body.classList.remove("lo
 zoom.onclick=zopen;zx.onclick=zclose;
 
 /* PLAYER EM TELA CHEIA */
-const lb=document.getElementById("lb"),lbv=document.getElementById("lbv");let last=null;
-function open(i,from){const v=V[i];last=from;document.getElementById("lbt").textContent=v.cat+": "+v.t;document.getElementById("lby").href="https://www.youtube.com/watch?v="+encodeURIComponent(v.id);lbv.innerHTML=`<iframe src="${yt(v.id,"autoplay=1")}" title="${esc(v.t)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;lb.classList.add("open");document.body.classList.add("lock");document.getElementById("lbx").focus()}
+const lb=document.getElementById("lb"),lbv=document.getElementById("lbv");let last=null,lbCur=-1;
+function open(i,from){const v=V[i];last=from;lbCur=i;document.getElementById("lbt").textContent=vc(v)+": "+vt(v);document.getElementById("lby").href="https://www.youtube.com/watch?v="+encodeURIComponent(v.id);lbv.innerHTML=`<iframe src="${yt(v.id,"autoplay=1")}" title="${esc(vt(v))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;lb.classList.add("open");document.body.classList.add("lock");document.getElementById("lbx").focus()}
 const close=()=>{lb.classList.remove("open");lbv.innerHTML="";document.body.classList.remove("lock");last&&last.focus()};
 document.getElementById("lbx").onclick=close;
 lb.addEventListener("click",e=>{if(e.target===lb)close()});
@@ -492,6 +582,26 @@ document.addEventListener("keydown",e=>{if(e.key!=="Escape")return;if(zx.classLi
 
 addEventListener("scroll",()=>nav.classList.toggle("on",scrollY>8),{passive:true});
 document.getElementById("yr").textContent=new Date().getFullYear();
+
+/* TROCA DE IDIOMA */
+const setLang=l=>{
+ if(!T[l])return;L=l;
+ try{localStorage.setItem("lang",l)}catch(e){}
+ document.documentElement.lang=l==="pt"?"pt-BR":l;
+ document.title=tx("title");
+ document.querySelector('meta[name="description"]').content=tx("desc");
+ document.querySelectorAll("[data-i18n]").forEach(el=>{const v=tx(el.dataset.i18n);if(v!=null)el.innerHTML=v});
+ document.querySelectorAll("[data-i18n-attr]").forEach(el=>el.dataset.i18nAttr.split(";").forEach(p=>{const[a,k]=p.split(":");el.setAttribute(a,tx(k))}));
+ document.querySelectorAll(".wa-msg").forEach(a=>a.href="https://wa.me/5547996688989?text="+encodeURIComponent(tx("waMsg")));
+ ml.querySelectorAll(".roll").forEach((r,i)=>r.querySelectorAll("span").forEach(s=>s.textContent=tx("nav")[i]));
+ gis.forEach((g,i)=>{const v=V[i];g.setAttribute("aria-label",vc(v)+": "+vt(v));g.querySelector(".gv b").textContent=vt(v);g.querySelector(".gv small").textContent=vc(v);g.querySelector(".gx .cat").textContent=vc(v);g.querySelector(".gx h3").textContent=vt(v);g.querySelector(".gx button span").textContent=tx("watchFull");const f=g.querySelector("iframe");f&&(f.title=tx("preview")+vt(v))});
+ plist.querySelectorAll("button").forEach((b,i)=>{b.querySelector("b").textContent=vt(V[i]);b.querySelector("small").textContent=vc(V[i])});
+ capt();
+ document.getElementById("lbt").textContent=lbCur<0?tx("video"):vc(V[lbCur])+": "+vt(V[lbCur]);
+ document.querySelectorAll("#lang [data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===l));
+};
+document.getElementById("lang").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(b)setLang(b.dataset.lang)});
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>setLang(L));else setLang(L);
 }
 </script>
 
@@ -505,7 +615,7 @@ document.getElementById("yr").textContent=new Date().getFullYear();
   body.lock .wa-float{opacity:0;pointer-events:none}
 }
 </style>
-<a class="wa-float" href="https://wa.me/5547996688989?text=Oi%20Antony!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20v%C3%ADdeo." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp" title="Chamar no WhatsApp">
+<a class="wa-float wa-msg" href="https://wa.me/5547996688989" target="_blank" rel="noopener" aria-label="Message on WhatsApp" title="Message on WhatsApp" data-i18n-attr="aria-label:waCta;title:waCta">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
 </a>
 </body>
